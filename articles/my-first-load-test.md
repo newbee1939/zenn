@@ -161,7 +161,7 @@ K6の実行結果やGoogle Cloudのメトリクスを元にボトルネックを
 
 こちらについては、Zennにも知見を共有してあります。
 
-https://zenn.dev/newbee1958/articles/9c23645f3e30ea
+https://zenn.dev/newbee1939/articles/prometheus-prisma-tuning
 
 最終的にはこのconnection_limitの調整を行ったことで、パフォーマンスが劇的に改善し、負荷試験の目標値をクリアすることができました。
 
